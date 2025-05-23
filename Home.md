@@ -1,0 +1,2 @@
+Welcome to the Kuavistore wiki!
+"Step into Gaur Gift Gallery, a charming boutique brimming with distinctive presents for every special event. Located near Bikaner Sweets in Jahangir Puri, Delhi, our gallery is your one-stop destination for thoughtfully curated gifts. From photography services that capture life's beautiful moments to elegant corporate gifts that leave a lasting impression, we've got you covered. Join us on this exciting journey, and make your loved ones feel cherished with each perfectly chosen gift."
